@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>odds 96 - Support Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div id="app">
+        
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <span class="logo-text">odds</span>
+                <span class="logo-number">96</span>
+            </div>
+        </header>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-btn active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </button>
+            <button class="nav-btn" data-page="requests">
+                <i class="fas fa-list-alt"></i>
+                <span>Requests</span>
+            </button>
+            <button class="nav-btn" data-page="profile">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </button>
+        </nav>
+
+        <!-- Pages Container -->
+        <main class="pages-container">
+            
+            <!-- HOME PAGE -->
+            <section id="home-page" class="page active">
+                <div class="hero-section">
+                    <div class="promo-card">
+                        <h2>Up to 15% Weekly Cashback</h2>
+                        <p>direct on your balance</p>
+                    </div>
+                </div>
+
+                <div class="how-it-works">
+                    <h3>How It Works</h3>
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <p>Select your problem type below</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <p>Fill in all required details</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <p>Upload relevant screenshots</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <p>Submit and track in Requests</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-section">
+                    <h3>Select Your Problem</h3>
+                    <div class="problem-cards">
+                        <div class="problem-card" data-problem="deposit">
+                            <div class="card-icon">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Deposit Problem</h4>
+                                <p>Payment not reflected in account</p>
+                            </div>
+                            <i class="fas fa-chevron-right arrow"></i>
+                        </div>
+
+                        <div class="problem-card" data-problem="withdrawal">
+                            <div class="card-icon">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Withdrawal Problem</h4>
+                                <p>Withdrawal pending or failed</p>
+                            </div>
+                            <i class="fas fa-chevron-right arrow"></i>
+                        </div>
+
+                        <div class="problem-card" data-problem="other">
+                            <div class="card-icon">
+                                <i class="fas fa-exclamation-circle"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Other Problem</h4>
+                                <p>Any other technical issue</p>
+                            </div>
+                            <i class="fas fa-chevron-right arrow"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trust-section">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Secure</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Fast Resolution</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REQUESTS PAGE -->
+            <section id="requests-page" class="page">
+                <div class="page-header">
+                    <h2>My Requests</h2>
+                    <p>Track all your submitted issues</p>
+                </div>
+
+                <div class="requests-list" id="requests-list">
+                    <!-- Requests will be populated here -->
+                </div>
+
+                <div class="empty-state" id="empty-state">
+                    <div class="empty-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>No Requests Yet</h3>
+                    <p>Submit your first problem from the Home page</p>
+                </div>
+            </section>
+
+            <!-- PROFILE PAGE -->
+            <section id="profile-page" class="page">
+                <div class="profile-header">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h2>Guest User</h2>
+                    <p>Verify your account to continue</p>
+                </div>
+
+                <div class="profile-menu">
+                    <div class="menu-item" id="verify-account-btn">
+                        <div class="menu-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Verify Account</h4>
+                            <p>Complete verification to use services</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Notifications</h4>
+                            <p>Manage your alerts</p>
+                        </div>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="notifications" checked>
+                            <label for="notifications"></label>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Dark Mode</h4>
+                            <p>Always on</p>
+                        </div>
+                        <div class="toggle-switch">
+                            <input type="checkbox" id="darkmode" checked disabled>
+                            <label for="darkmode"></label>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Language</h4>
+                            <p>English</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Help Center</h4>
+                            <p>FAQs and support</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+
+                    <div class="menu-item danger">
+                        <div class="menu-icon">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </div>
+                        <div class="menu-content">
+                            <h4>Log Out</h4>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <div class="app-info">
+                    <p>odds 96 Support v1.0.0</p>
+                    <p class="copyright">Protected by reCAPTCHA</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- LOGIN POPUP (Account Verification) -->
+    <div id="login-overlay" class="login-overlay">
+        <div class="login-popup">
+            <button class="close-btn" id="close-login">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="login-header">
+                <div class="logo">
+                    <span class="logo-text">odds</span>
+                    <span class="logo-number">96</span>
+                </div>
+                <h2>Up to 15% Weekly Cashback</h2>
+                <p>direct on your balance</p>
+            </div>
+
+            <form id="login-form" class="login-form">
+                <div class="input-group">
+                    <div class="country-code">
+                        <img src="https://flagcdn.com/w40/in.png" alt="India">
+                        <span>+91</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <input type="tel" id="phone" placeholder="Phone number" maxlength="10">
+                </div>
+
+                <div class="input-group password-group">
+                    <input type="password" id="password" placeholder="Password">
+                    <button type="button" class="toggle-password">
+                        <i class="fas fa-eye-slash"></i>
+                    </button>
+                </div>
+
+                <div class="remember-row">
+                    <label class="remember-label">
+                        <input type="checkbox" id="remember-me" checked>
+                        <span class="checkmark"></span>
+                        <span class="remember-text">Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot your password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Log In</button>
+            </form>
+
+            <div class="divider">
+                <span>or continue with</span>
+            </div>
+
+            <div class="social-login">
+                <button class="social-btn email-btn">
+                    <i class="fas fa-envelope"></i>
+                </button>
+                <button class="social-btn google-btn">
+                    <img src="https://www.google.com/favicon.ico" alt="Google">
+                </button>
+                <button class="social-btn telegram-btn">
+                    <i class="fab fa-telegram-plane"></i>
+                </button>
+            </div>
+
+            <div class="signup-link">
+                <span>Not registered?</span>
+                <a href="#" class="join-link">Join Us <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <div class="recaptcha-text">
+                <p>This site is protected by reCAPTCHA and the Google <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a> apply.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROBLEM FORM POPUP -->
+    <div id="problem-overlay" class="problem-overlay">
+        <div class="problem-popup">
+            <div class="popup-header">
+                <button class="back-btn" id="close-problem">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h3 id="problem-title">Deposit Problem</h3>
+                <div class="spacer"></div>
+            </div>
+
+            <form id="problem-form" class="problem-form">
+                <div class="form-group">
+                    <label>Upload Payment Screenshot</label>
+                    <div class="upload-area" id="upload-area">
+                        <input type="file" id="problem-image" accept="image/*" hidden>
+                        <div class="upload-placeholder">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>Tap to upload image</p>
+                            <span>Supports: JPG, PNG</span>
+                        </div>
+                        <img id="preview-image" class="preview-image" hidden>
+                        <button type="button" class="remove-image" id="remove-image" hidden>
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label id="amount-label">Deposit Amount</label>
+                    <div class="amount-input">
+                        <span class="currency">₹</span>
+                        <input type="number" id="amount" placeholder="Enter amount" min="1">
+                    </div>
+                </div>
+
+                <div class="form-group" id="utr-group">
+                    <label>UTR Number</label>
+                    <input type="text" id="utr" placeholder="Enter UTR/Transaction ID">
+                </div>
+
+                <div class="form-group" id="gameid-group">
+                    <label>Top X Game ID</label>
+                    <input type="text" id="gameid" placeholder="Enter your Game ID">
+                </div>
+
+                <div class="form-group" id="description-group" hidden>
+                    <label>Problem Description</label>
+                    <textarea id="description" placeholder="Describe your problem in detail..." rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Success!</span>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
